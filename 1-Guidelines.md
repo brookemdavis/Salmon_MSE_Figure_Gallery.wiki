@@ -23,8 +23,9 @@ Suggest major changes in an issue. Editorial changes can be made by any collabor
 
 ### Best Practices For MSE Plots
 
-* Lead editor for the markdown doc?
-* Process for drafting
+The long-term plan is to develop a *Best Practices*  document based on our discussions of alternative
+plotting approaches showcased in the gallery. Details  to be determined (e.g. process, leads, contribution guidelines, timelines) 
+
 
 ## How to Contribute Figures and Source Code
 * [Clone](https://help.github.com/articles/cloning-a-repository/) or [fork](https://help.github.com/articles/fork-a-repo/) the repository
