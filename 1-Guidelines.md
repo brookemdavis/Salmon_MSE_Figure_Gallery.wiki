@@ -16,13 +16,13 @@ Text
 
 ## How to Contribute to this Wiki
 
-## Repository Information (Guidelines etc.)
+### Repository Information (Guidelines etc.)
 
 Text
 * list
 * list
 
-## Best Practices For MSE Plots
+### Best Practices For MSE Plots
 
 * Lead editor for the markdown doc?
 * Process for drafting
