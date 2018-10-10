@@ -1,5 +1,3 @@
-Suggest to put some very general introduction here:
-
 ## Purpose of this Repository
 
 The purpose of this repository is for the Salmon MSE Working Group to share figures (and code to make those figures) pertaining to salmon MSE or related topics. The "Issues" tab is a place where discussion can take place pertaining to code issues and feedback. 
