@@ -1,17 +1,15 @@
-This page has the guidelines for participating in this repository.
-
 ##  How to Use the *Issues* Threads
 
 ### Technical Questions / Bug Reports
-Text
-* list
-* list
+Submit each as a new issue. Do not "fix" bugs in other people's code, rather suggest a change in an issue.
 
 ### Layout / Conceptual Feedback
+Submit feedback as an issue.
 
-Text
-* list
-* list
+### General Discussion
+Issue thread can also be used for more general discussion. For example: "Has anyone created a figure using xx package?". 
+
+For each issue, state which figure your issue is pertaining to in title of issue. If it is not related to a specific figure, label as "General". 
 
 
 ## How to Contribute to this Wiki
