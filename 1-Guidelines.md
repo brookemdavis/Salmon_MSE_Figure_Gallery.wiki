@@ -9,6 +9,7 @@ Submit feedback as an issue.
 ### General Discussion
 Issue thread can also be used for more general discussion. For example: "Has anyone created a figure using xx package?". 
 
+### Issue Names
 For each issue, state which figure your issue is pertaining to in title of issue. If it is not related to a specific figure, label as "General". 
 
 
