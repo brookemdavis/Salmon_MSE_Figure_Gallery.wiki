@@ -18,5 +18,6 @@ Members of the Salmon MSE Working Group:
 * Brooke Davis (DFO-Annacis)
 * Cameron Freshwater (DFO-PBS)
 * Brendan Connors (DFO-IOS)
+* Catarina Wor (DFO-PBS)
 * Mike Staley (Consultant)
 * Gottfried Pestal (SOLV Consulting)
