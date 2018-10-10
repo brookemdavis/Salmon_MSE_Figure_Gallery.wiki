@@ -9,23 +9,22 @@ Submit feedback as an issue.
 ### General Discussion
 Issue thread can also be used for more general discussion. For example: "Has anyone created a figure using xx package?". 
 
+### Changes/Additions to the Wiki
+Propose changes or additions to the Wiki with an issue, so that it can be discussed by the group before being made.
+
 ### Issue Names
-For each issue, state which figure your issue is pertaining to in title of issue. If it is not related to a specific figure, label as "General". 
+For each issue, state which figure your issue is pertaining to in title of issue. If it is not related to a specific figure, label as "General". Label wiki changes as "Wiki Edit".
 
 
 ## How to Contribute to this Wiki
 
 ### Repository Information (Guidelines etc.)
-
-Text
-* list
-* list
+Suggest major changes in an issue. Editorial changes can be made by any collaborator.
 
 ### Best Practices For MSE Plots
 
 * Lead editor for the markdown doc?
 * Process for drafting
-
 
 ## How to Contribute Figures and Source Code
 * [Clone](https://help.github.com/articles/cloning-a-repository/) or [fork](https://help.github.com/articles/fork-a-repo/) the repository
