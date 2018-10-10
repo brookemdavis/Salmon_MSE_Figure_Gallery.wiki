@@ -8,10 +8,10 @@ The purpose of this repository is for the Salmon MSE Working Group to share figu
 
 Goals of the Salmon MSE Working Group:
 
-* 1) Create consistency for terminology, plots, etc. where we can to reduce confusion for ourselves & processes
-* 2) Share code, meeting materials, exercises, etc.
-* 3) Leverage skills/knowledge to improve efficiency for everybody
-* 4) General “keep everyone in the loop” with respect to salmon MSE projects
+ 1) Create consistency for terminology, plots, etc. where we can to reduce confusion for ourselves & processes
+ 2) Share code, meeting materials, exercises, etc.
+ 3) Leverage skills/knowledge to improve efficiency for everybody
+ 4) General “keep everyone in the loop” with respect to salmon MSE projects
 
 Members of the Salmon MSE Working Group:
 * Kendra Holt (DFO-IOS)
